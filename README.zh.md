@@ -5,7 +5,7 @@
 零第三方依赖的 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) 插件包：为每个 DSH 会话 1:1 绑定一个常驻 **AGY 搭档**（通过 ACP 驱动 Antigravity CLI `agy acp`，工具名 `subagent_agy`），支持跨轮自动续跑保留上下文、输入框快捷按钮与 `/agy` 斜杠命令，并在 Web GUI 右侧栏提供「AGY 搭档」实时面板。
 
 > **免责与商标声明**
-> 本项目为独立的非官方社区插件，与 Google / Antigravity 及 DeepSeek **无任何官方关联、背书或赞助关系**。文中提及的产品名称与商标均归各自所有者所有。本仓库包含的所有图标素材（`icon.svg` 及内联 SVG）均为原创绘制，遵循 [MIT-NC](LICENSE) 协议。
+> 本项目为独立的非官方社区插件，与 Google / Antigravity 及 DeepSeek **无任何官方关联、背书或赞助关系**。文中提及的产品名称与商标均归各自所有者所有。本仓库包含的所有图标素材（`icon.svg` 及内联 SVG）均为原创绘制，遵循 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 协议。
 
 ---
 
@@ -158,9 +158,10 @@ node --check lib/index.js lib/client.js lib/acp-driver.mjs lib/agy-bin.mjs lib/b
 
 ## 许可证与贡献
 
-本项目基于 **MIT-NC（MIT 非商业版）** 协议发布，完整条款见 [LICENSE](LICENSE)。
+本项目基于 **MIT-NC / MITNC-1.0（MIT + NO CLAUDE）** 协议（`LicenseRef-MITNC-1.0`）发布，完整条款见 [LICENSE](LICENSE)。
 
-- **非商业源代码可用许可（Source-Available / Non-Commercial）**：允许免费用于个人、学术研究、教学等非商业用途的使用、修改与分发。由于包含非商业限制，MIT-NC **不属于** OSI 认可的严格意义上的开源（Open Source）许可证。
-- **商业使用授权**：任何商业用途（包括集成到付费产品/服务、商业 SaaS 托管、收费分发或企业商业运营等）均须事先另行获得版权所有者的书面授权。
+- **对非排除方的 MIT 宽松授权**：除排除方外的任何个人与组织均可自由使用、复制、修改、合并、发布、分发、再许可及销售本作品（个人与商业用途均允许），只需保留版权声明与第 2 条排除条款的向下传递（flow-down）。
+- **No Claude 排除条款**：不向 Anthropic, PBC 及其关联方、代表其行事的人员，以及其爬虫/模型/训练/评测/蒸馏管线（含 Claude、Claude Code、ClaudeBot 等）授予任何许可或权利，并明示保留文本与数据挖掘（TDM）退出权；衍生作品须继续保留该排除条款。
+- **许可性质说明**：由于包含针对特定主体的排除限制，MITNC-1.0 属于自定义**源代码可用（source-available）**许可，而非 OSI 认可的标准开源（Open Source）许可证。
 
 欢迎提交 Issue 与 Pull Request。

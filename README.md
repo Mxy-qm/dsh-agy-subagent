@@ -5,7 +5,7 @@
 A zero-dependency [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) plugin bundle that binds a **standing AGY partner** (Antigravity CLI over ACP, `agy acp`) 1:1 to each DSH session via the `subagent_agy` tool, with cross-turn session resume, a composer quick-send button & `/agy` command, and a right-sidebar **AGY partner** panel.
 
 > **Disclaimer & Trademarks**
-> This is an independent, unofficial community plugin. It is **not** affiliated with, endorsed by, or sponsored by Google (Antigravity) or DeepSeek. All product names, trademarks, and registered trademarks are the property of their respective owners. All icons bundled in this repository (`icon.svg` and inline SVGs) are original works licensed under [MIT-NC](LICENSE).
+> This is an independent, unofficial community plugin. It is **not** affiliated with, endorsed by, or sponsored by Google (Antigravity) or DeepSeek. All product names, trademarks, and registered trademarks are the property of their respective owners. All icons bundled in this repository (`icon.svg` and inline SVGs) are original works licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
 
 ---
 
@@ -163,9 +163,10 @@ node --check lib/index.js lib/client.js lib/acp-driver.mjs lib/agy-bin.mjs lib/b
 
 ## License & Contributing
 
-This project is released under the **MIT-NC (MIT Non-Commercial)** license — see [LICENSE](LICENSE) for full terms.
+This project is released under the **MIT-NC / MITNC-1.0 (MIT + NO CLAUDE)** license (`LicenseRef-MITNC-1.0`) — see [LICENSE](LICENSE) for full terms.
 
-- **Source-available, non-commercial**: Free to use, study, modify, and redistribute for personal, academic, and other non-commercial purposes. Because of the non-commercial restriction, MIT-NC is **not** an OSI-approved Open Source license.
-- **Commercial use**: Any commercial use (including paid products, commercial services/SaaS, or commercial redistribution) requires separate prior written authorization from the copyright holder.
+- **Permissive MIT terms for everyone else**: Any non-excluded individual or organization may freely use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this work (both personal and commercial use are permitted), provided the copyright notice and Section 2 flow-down notice are preserved.
+- **No Claude exclusion**: No license or rights are granted to Anthropic, PBC, its affiliates, personnel acting on its behalf, or its crawlers/models/training/evaluation pipelines (including an express text-and-data-mining opt-out), and derivative works must retain this exclusion.
+- **Source-available status**: Because Section 2 excludes a specific party, MITNC-1.0 is a custom **source-available** license rather than an OSI-approved Open Source license.
 
-Issues and pull requests for non-commercial improvements are welcome.
+Issues and pull requests are welcome.

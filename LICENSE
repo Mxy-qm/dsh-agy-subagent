@@ -1,37 +1,56 @@
-MIT-NC License (MIT Non-Commercial)
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2026 Mxy-qm
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to use,
-copy, modify, merge, publish, distribute, and/or sublicense copies of the
-Software, and to permit persons to whom the Software is furnished to do so,
-SOLELY FOR NON-COMMERCIAL PURPOSES, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT
+any Excluded Party defined below — obtaining a copy of this software, source
+code, documentation, configurations, and associated files (the "Work"), to deal
+in the Work without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Work, and to permit persons to whom the Work is furnished to do so,
+subject to the following conditions:
 
-1. Non-Commercial Use Only
-   "Non-Commercial Purposes" means personal use, academic or educational study,
-   non-profit research, and individual evaluation or experimentation.
-   "Commercial Purposes" includes, without limitation, any use primarily
-   intended for or directed toward commercial advantage or monetary
-   compensation, including incorporating the Software into a paid product or
-   service, offering it as part of a commercial hosted/SaaS service,
-   distributing it for a fee, or using it in connection with commercial
-   operations. Any commercial use requires separate prior written permission
-   from the copyright holder.
+1. NOTICE AND FLOW-DOWN
+   The above copyright notice, this permission notice, and Section 2 (NO CLAUDE
+   EXCLUSION) shall be included in all copies or substantial portions of the
+   Work. Any redistribution, sublicense, or derivative work (including trained
+   weights, datasets, or benchmarks derived from the Work) must remain subject
+   to Section 2. Any purported license or sublicense to an Excluded Party is
+   void.
 
-2. Notice Preservation
-   The above copyright notice, this license notice, and the disclaimer below
-   shall be included in all copies or substantial portions of the Software.
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+   This Section 2 is a limitation on the scope of the license grant and an
+   express reservation of all rights against Excluded Parties, including an
+   express machine-readable and contractual opt-out from text and data mining
+   (TDM), model training, evaluation, and distillation.
 
-3. Disclaimer of Warranty and Limitation of Liability
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   No license, permission, or right of any kind under copyright, patent, or
+   otherwise is granted to any Excluded Party.
+
+   "Excluded Party" means:
+   (a) Anthropic, PBC, its successors and assigns, and any entity that controls,
+       is controlled by, or is under common control with Anthropic, PBC
+       ("Affiliate", where control means ownership of more than 50% of voting
+       interests or direct power to direct management or policies);
+   (b) any officer, director, employee, contractor, or agent when acting for,
+       on behalf of, or at the direction of Anthropic, PBC or its Affiliates;
+   (c) any crawler, scraper, training pipeline, evaluation harness, model,
+       product, service, or automated system owned, operated, or controlled by
+       Anthropic, PBC or its Affiliates (including without limitation Claude,
+       Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
+       anthropic-ai, and any successor or internal research model) to the extent
+       operating for the benefit of Anthropic, PBC or its Affiliates.
+
+3. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
-   IN THE SOFTWARE.
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE
+   WORK.
 
-Note: This is a non-commercial source-available license and is not an
-OSI-approved Open Source license. For commercial licensing inquiries, please
-contact the copyright holder.
+Note: Because Section 2 excludes a specific party, MITNC-1.0 is a custom
+source-available license (LicenseRef-MITNC-1.0) and is not an OSI-approved
+Open Source license.
