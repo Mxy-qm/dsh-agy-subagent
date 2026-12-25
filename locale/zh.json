@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AGY 搭档（ACP 常驻会话）",
+    "description": "为每个 DSH 会话绑定一个常驻 AGY 搭档（Antigravity CLI over ACP），跨轮自动续跑保留上下文，并在右侧栏提供上下文占用、协作过程与账号额度面板。"
+  }
+}

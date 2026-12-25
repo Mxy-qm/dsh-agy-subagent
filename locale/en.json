@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AGY partner (ACP persistent session)",
+    "description": "Binds a standing AGY partner (Antigravity CLI over ACP) to each DSH session with automatic cross-turn session resume, plus a right-sidebar panel for live context usage, progress, and account quota."
+  }
+}

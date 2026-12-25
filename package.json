@@ -1,0 +1,56 @@
+{
+  "name": "@local/dsh-agy-subagent",
+  "version": "0.2.0",
+  "license": "MIT",
+  "author": "Mxy-qm",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "description": "Binds a standing AGY partner (Antigravity CLI over ACP) to each DeepSeek Harness session via subagent_agy, with cross-turn session resume, /agy composer shortcut, and a right-sidebar panel for context usage, turn progress, model controls, and account quota.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "antigravity",
+    "agy",
+    "acp",
+    "subagent",
+    "cordis"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mxy-qm/dsh-agy-subagent.git"
+  },
+  "homepage": "https://github.com/Mxy-qm/dsh-agy-subagent#readme",
+  "bugs": {
+    "url": "https://github.com/Mxy-qm/dsh-agy-subagent/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ]
+}
