@@ -1,7 +1,7 @@
 {
   "name": "@local/dsh-agy-subagent",
   "version": "0.2.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Mxy-qm",
   "type": "module",
   "main": "lib/index.js",

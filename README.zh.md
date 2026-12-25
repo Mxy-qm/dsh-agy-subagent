@@ -5,7 +5,7 @@
 零第三方依赖的 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) 插件包：为每个 DSH 会话 1:1 绑定一个常驻 **AGY 搭档**（通过 ACP 驱动 Antigravity CLI `agy acp`，工具名 `subagent_agy`），支持跨轮自动续跑保留上下文、输入框快捷按钮与 `/agy` 斜杠命令，并在 Web GUI 右侧栏提供「AGY 搭档」实时面板。
 
 > **免责与商标声明**
-> 本项目为独立的非官方社区插件，与 Google / Antigravity 及 DeepSeek **无任何官方关联、背书或赞助关系**。文中提及的产品名称与商标均归各自所有者所有。本仓库包含的所有图标素材（`icon.svg` 及内联 SVG）均为原创绘制，按 MIT 协议开源。
+> 本项目为独立的非官方社区插件，与 Google / Antigravity 及 DeepSeek **无任何官方关联、背书或赞助关系**。文中提及的产品名称与商标均归各自所有者所有。本仓库包含的所有图标素材（`icon.svg` 及内联 SVG）均为原创绘制，遵循 [MIT-NC](LICENSE) 协议。
 
 ---
 
@@ -158,4 +158,9 @@ node --check lib/index.js lib/client.js lib/acp-driver.mjs lib/agy-bin.mjs lib/b
 
 ## 许可证与贡献
 
-本项目基于 [MIT License](LICENSE) 开源。欢迎提交 Issue 与 Pull Request。
+本项目基于 **MIT-NC（MIT 非商业版）** 协议发布，完整条款见 [LICENSE](LICENSE)。
+
+- **非商业源代码可用许可（Source-Available / Non-Commercial）**：允许免费用于个人、学术研究、教学等非商业用途的使用、修改与分发。由于包含非商业限制，MIT-NC **不属于** OSI 认可的严格意义上的开源（Open Source）许可证。
+- **商业使用授权**：任何商业用途（包括集成到付费产品/服务、商业 SaaS 托管、收费分发或企业商业运营等）均须事先另行获得版权所有者的书面授权。
+
+欢迎提交 Issue 与 Pull Request。
