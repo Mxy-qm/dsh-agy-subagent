@@ -1,13 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
     </linearGradient>
+    <radialGradient id="aura" cx="32" cy="29.5" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="-22" y1="-10" x2="22" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c2889"/>
+      <stop offset="32%" stop-color="#7c4dff"/>
+      <stop offset="66%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="rearShade" x1="0" y1="-10.8" x2="0" y2="-1.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="star" x1="22" y1="12.5" x2="42" y2="46.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <clipPath id="starClip">
+      <path d="M32 12.5 C33.7 24.1 36.9 27.3 48.5 29 C36.9 30.7 33.7 33.9 32 45.5 C30.3 33.9 27.1 30.7 15.5 29 C27.1 27.3 30.3 24.1 32 12.5 Z"/>
+    </clipPath>
+    <clipPath id="backClip">
+      <rect x="-30" y="-18" width="60" height="18.35"/>
+    </clipPath>
+    <clipPath id="frontClip">
+      <rect x="-30" y="-0.35" width="60" height="18.35"/>
+    </clipPath>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#0f172a"/>
-  <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#g)" opacity="0.25"/>
-  <circle cx="22" cy="32" r="7" fill="none" stroke="#a78bfa" stroke-width="3"/>
-  <circle cx="42" cy="32" r="7" fill="none" stroke="#22d3ee" stroke-width="3"/>
-  <path d="M29 32 H35" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="15" fill="url(#aura)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g transform="translate(32 32) rotate(-24)" clip-path="url(#backClip)">
+    <path fill-rule="evenodd" fill="url(#ribbon)" d="M -23.6 0 A 23.6 10.6 0 1 0 23.6 0 A 23.6 10.6 0 1 0 -23.6 0 Z M -20.0 -1.05 A 20.0 7.25 0 1 0 20.0 -1.05 A 20.0 7.25 0 1 0 -20.0 -1.05 Z"/>
+    <path fill-rule="evenodd" fill="url(#rearShade)" d="M -23.6 0 A 23.6 10.6 0 1 0 23.6 0 A 23.6 10.6 0 1 0 -23.6 0 Z M -20.0 -1.05 A 20.0 7.25 0 1 0 20.0 -1.05 A 20.0 7.25 0 1 0 -20.0 -1.05 Z"/>
+  </g>
+  <path d="M32 12.5 C33.7 24.1 36.9 27.3 48.5 29 C36.9 30.7 33.7 33.9 32 45.5 C30.3 33.9 27.1 30.7 15.5 29 C27.1 27.3 30.3 24.1 32 12.5 Z" fill="url(#star)"/>
+  <g clip-path="url(#starClip)">
+    <g transform="translate(32 32) rotate(-24)" clip-path="url(#frontClip)">
+      <path fill-rule="evenodd" fill="#090d1a" fill-opacity="0.58" stroke="#090d1a" stroke-opacity="0.52" stroke-width="2.2" transform="translate(0 0.7)" d="M -23.6 0 A 23.6 10.6 0 1 0 23.6 0 A 23.6 10.6 0 1 0 -23.6 0 Z M -20.0 -1.05 A 20.0 7.25 0 1 0 20.0 -1.05 A 20.0 7.25 0 1 0 -20.0 -1.05 Z"/>
+    </g>
+  </g>
+  <g transform="translate(32 32) rotate(-24)" clip-path="url(#frontClip)">
+    <path fill-rule="evenodd" fill="url(#ribbon)" d="M -23.6 0 A 23.6 10.6 0 1 0 23.6 0 A 23.6 10.6 0 1 0 -23.6 0 Z M -20.0 -1.05 A 20.0 7.25 0 1 0 20.0 -1.05 A 20.0 7.25 0 1 0 -20.0 -1.05 Z"/>
+  </g>
+  <g transform="translate(32 32) rotate(-24)">
+    <circle cx="21.6" cy="-1.4" r="5.1" fill="#22d3ee" fill-opacity="0.22"/>
+    <circle cx="21.6" cy="-1.4" r="3" fill="#67e8f9"/>
+  </g>
 </svg>
