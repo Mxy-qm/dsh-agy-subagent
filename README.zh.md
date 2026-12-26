@@ -16,7 +16,7 @@
   - 同一 DSH 会话首次调用 `subagent_agy` 时通过 ACP `session/new` 创建 AGY 会话并持久化到 `~/.dsh/agy-subagent/bindings.json`；后续轮次（含重启 DSH 后）自动通过 ACP `session/resume` 续跑同一 AGY 会话，保留上下文。
   - **并发控制**：不同 DSH 会话并行执行；同一 DSH 会话内并发触发的多个 `subagent_agy` 调用按 FIFO 串行排队，待前一次完成并落盘后再续跑，避免会话冲突。
   - **失败自动回退**：若 `session/resume` 失败（如历史会话已清理或目录变更被拒），记录 `resume_fallback` 事件、清理旧绑定并自动回退到 `session/new` 建立新绑定，不阻断主流程。
-  - **Lead 协作定位提示（`tool:subagent_agy:partner`）**：仅在挂载了 `subagent_agy` 的会话（`standard` / `ptc` / `cordis`）中注入系统提示节，明确告知 lead 是在与常驻搭档增量协作，并约定派活纪律（先引用户原话、歧义先问清、给边界不锚定解法、后续只发增量）。
+  - **Lead 协作定位提示（`tool:subagent_agy:partner`）**：仅在挂载了 `subagent_agy` 的会话（`standard` / `ptc` / `cordis`）中注入系统提示节，明确告知 lead 是在与常驻搭档增量协作，并约定三段式硬分区派活格式（用户原话 / 必要上下文与硬边界 / Lead 建议性解读·可选且允许 AGY 推翻）及增量续跑纪律。
 - **输入框快捷入口（一键交给 AGY + `/agy` 斜杠命令）**
   - **Composer 快捷按钮**（注册在 `conversation.input.right`，在 `chat` / `minimal` 预设与只读会话中自动隐藏）：
     - 输入框已有任务或附件时，显示「交给 AGY」/「Send to AGY」，一键前置调用 `subagent_agy` 的明确指引（保留 `@file` 引用与附件，已手写委派意图时不重复包装）并立即发送给 lead；
