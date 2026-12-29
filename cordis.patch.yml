@@ -8,7 +8,7 @@
         providerName: agy
         permission: allow
         autoOpen: true
-        keepRuns: 50
+        maxRunsBytes: 209715200
 
 # Cordis patches replace a targeted row's `config` wholesale (no deep-merge into
 # `config.plugins`). Below we restate the shipped Web presets `standard`, `ptc`, and

@@ -87,7 +87,7 @@
 | `agyArgs` | `['acp', '--dangerously-skip-permissions']` | 启动 `agy` 时传入的参数列表 |
 | `agyBin` | *（自动探测）* | 显式指定 `agy` 可执行文件路径 |
 | `autoOpen` | `true` | 当前会话启动新轮次且右侧栏已展开时自动切到「AGY 搭档」Tab |
-| `keepRuns` | `50` | `~/.dsh/agy-subagent/runs/` 最多保留的最近 `.jsonl` 日志数量 |
+| `maxRunsBytes` | `209715200`（200 MB） | 冷层原始 `.jsonl` 过程日志在 `~/.dsh/agy-subagent/runs/` 的总磁盘字节预算；淘汰最旧原始日志前会先确保写入热层 `~/.dsh/agy-subagent/sessions/<session>.json` 永久轻量索引（永不淘汰） |
 
 ### 环境变量覆盖（跨机可移植探测）
 
@@ -95,7 +95,8 @@
 
 - `DSH_AGY_BIN`：显式指定 `agy` 路径（探测顺序：`config.agyBin` → `DSH_AGY_BIN` → 常见平台安装目录如 `%LOCALAPPDATA%\agy\bin\agy.exe`、`~/.local/bin/agy`、`~/.antigravity/bin/agy`、`~/.agy/bin/agy`、`/usr/local/bin/agy` → `PATH`）
 - `DSH_AGY_STATE_DIR`：状态根目录（默认 `~/.dsh/agy-subagent`）
-- `DSH_AGY_RUNS_DIR`：运行日志目录（默认 `<stateDir>/runs`）
+- `DSH_AGY_SESSIONS_DIR`：热层按会话永久轻量索引目录（默认 `<stateDir>/sessions`）
+- `DSH_AGY_RUNS_DIR`：冷层原始 JSONL 过程日志目录（默认 `<stateDir>/runs`）
 - `DSH_AGY_SETTINGS_PATH`：模型与思考等级配置文件（默认 `<stateDir>/settings.json`）
 - `DSH_AGY_BINDINGS_PATH`：会话绑定文件（默认 `<stateDir>/bindings.json`）
 - `DSH_AGY_KEEP_RUNS`：兼容代理脚本 `lib/proxy.mjs` 的日志保留数（默认 `50`）
