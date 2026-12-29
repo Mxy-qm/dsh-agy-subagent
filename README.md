@@ -17,10 +17,10 @@ A zero-dependency [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) plugi
   - **FIFO serialization per DSH session**: concurrent calls in the same DSH session queue in FIFO order so the same AGY session never collides; different DSH sessions run in parallel and remain fully isolated.
   - **Automatic fallback**: if `session/resume` fails (e.g., cleaned-up history or rejected working directory), logs a `resume_fallback` event, clears the stale binding, and starts a fresh `session/new` automatically.
   - **Lead collaboration prompt (`tool:subagent_agy:partner`)**: injects a scoped system prompt section only into sessions where `subagent_agy` is mounted (`standard`, `ptc`, `cordis`), clarifying that `subagent_agy` is a persistent partner rather than a one-shot subagent and enforcing a 3-part delegation structure (verbatim user words, factual context & hard boundaries, and optional overridable lead advisory notes) plus delta-only follow-ups.
-- **Composer Quick-Send Button & `/agy` Slash Command**
-  - **Composer button** (`conversation.input.right`, hidden on `chat`/`minimal` presets and read-only sessions):
-    - With text or attachments in the composer: click **Send to AGY** to prepend a clear `subagent_agy` delegation instruction (preserving `@file` references and attachments, without double-wrapping if already mentioned) and submit immediately to lead.
-    - When empty: click **AGY partner** to insert `/agy ` and focus the editor.
+- **Composer Sticky Toggle & `/agy` Slash Command**
+  - **Composer toggle switch** (`conversation.input.right`, hidden on `chat`/`minimal` presets and read-only sessions):
+    - Click **AGY partner** to toggle sticky `/agy` mode **ON** (highlighted pill, remembered per DSH session): automatically arms `/agy ` in the composer (preserving any text already typed) and automatically re-arms `/agy ` after every sent message so you can keep pressing `Enter` without clicking again.
+    - Click again to toggle **OFF**: clears an empty `/agy ` draft (or strips only the leading `/agy ` prefix while keeping any typed text). Manual Backspace on an empty `/agy ` is respected without fighting your cursor.
   - **Host `/agy <task>` command** (`ctx.commands.register`, supports `/` autocomplete and attachments): dispatches the delegation prompt directly to lead via `agent.followup`.
 - **Right-Sidebar "AGY partner" Panel**
   - **Unified Top Overview Card**:
