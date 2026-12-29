@@ -90,7 +90,7 @@ Configure under the `@local/dsh-agy-subagent` row (`id: agy-runs`):
 | `agyArgs` | `['acp', '--dangerously-skip-permissions']` | Arguments passed when spawning `agy` |
 | `agyBin` | *(auto-detected)* | Explicit path to the `agy` executable |
 | `autoOpen` | `true` | Auto-switch an already-expanded right sidebar to the AGY partner tab on new turns |
-| `maxRunsBytes` | `209715200` (200 MB) | Byte budget for cold raw `.jsonl` trace logs in `~/.dsh/agy-subagent/runs/`. Oldest raw traces are indexed into `~/.dsh/agy-subagent/sessions/<session>.json` (permanent lightweight index, never evicted) before reclamation |
+| `maxRunsBytes` | `209715200` (200 MB) | Default byte budget for cold raw `.jsonl` trace logs in `~/.dsh/agy-subagent/runs/` (`0` = unlimited). Can also be changed live in the panel's Turns header (persisted to `settings.json`). Oldest raw traces are indexed into `~/.dsh/agy-subagent/sessions/<session>.json` (permanent lightweight index, never evicted) before reclamation |
 
 ### Environment Variables (Portable Overrides)
 
@@ -100,6 +100,7 @@ No machine-specific paths are hardcoded. Binary and state locations resolve auto
 - `DSH_AGY_STATE_DIR`: state root directory (default `~/.dsh/agy-subagent`)
 - `DSH_AGY_SESSIONS_DIR`: permanent per-session lightweight turn index directory (hot tier, default `<stateDir>/sessions`)
 - `DSH_AGY_RUNS_DIR`: raw JSONL trace log directory (cold tier, default `<stateDir>/runs`)
+- `DSH_AGY_MAX_RUNS_BYTES`: default cold-tier raw trace byte budget (`0` = unlimited; overridden by panel setting in `settings.json`)
 - `DSH_AGY_SETTINGS_PATH`: model/thinking settings file (default `<stateDir>/settings.json`)
 - `DSH_AGY_BINDINGS_PATH`: DSH-to-AGY session binding store (default `<stateDir>/bindings.json`)
 - `DSH_AGY_KEEP_RUNS`: log retention count for the compatibility proxy script (`lib/proxy.mjs`, default `50`)
